@@ -16,6 +16,13 @@ Use this directory as the stable entrypoint for repository documentation.
 - what the repo does not claim: [what-we-do-not-claim.md](what-we-do-not-claim.md)
 - privacy context for public demos: [public-demo-privacy.md](public-demo-privacy.md)
 
+### Before you rely on a result
+
+1. Identify what was observed in the input and what the report inferred. If the sample, build or annotation is unclear, leave the interpretation unresolved.
+2. Check the [confidence model](confidence-model.md) for the type of evidence. A population estimate and a finding in one record answer different questions.
+3. Read the [limits of interpretation](what-we-do-not-claim.md). A reproducible calculation alone cannot establish a diagnosis or an individual treatment response.
+4. Keep source files and identifying details local. Use the [public demo guide](public-demo-privacy.md) before sharing an example.
+
 ## Workflow Guides
 
 - public-demo intake: [public-demo-ingestion.md](public-demo-ingestion.md)

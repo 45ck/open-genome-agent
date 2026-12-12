@@ -21,6 +21,6 @@ jobs:
       - run: npm ci
       - run: python -m pip install --upgrade pip
       - run: python -m pip install -e ".[dev]"
-      - run: noslop check --tier=fast --pack python --no-spell
-      - run: noslop check --tier=slow --pack python
+      - run: npm run quality:fast
+      - run: npm run quality:slow
       - run: npm run ci
